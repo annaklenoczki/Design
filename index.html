@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Anna Klenóczki · UX/UI designer</title>
-  <meta name="description" content="Anna Klenóczki is a UX/UI designer who makes products that feel like a friend: clear, kind and a little bit fun.">
+  <meta name="description" content="Anna Klenóczki is a UX/UI designer who makes products that feel like a friend: clear, kind and built on research.">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +18,7 @@
   <!-- ============ TOP BAR ============ -->
   <header class="topbar">
     <a class="brand" href="#top" aria-label="Anna Klenóczki, home">
-      <img src="assets/img/logo-mark.svg" alt="" width="30" height="36">
+      <img src="assets/img/logo-mark.svg" alt="" width="28" height="33">
       <span class="brand__text mono">Anna Klenóczki<br>UX/UI designer</span>
     </a>
 
@@ -30,60 +30,65 @@
     </nav>
 
     <div class="topbar__right">
-      <span class="status mono"><span class="status__dot" aria-hidden="true"></span>Open to new projects</span>
+      <span class="status mono"><span class="status__dot" aria-hidden="true"></span>Open to roles and projects</span>
       <a class="btn btn--ink btn--small" href="#contact">Say hi</a>
     </div>
   </header>
 
   <main id="main">
-    <!-- ============ HERO: THE DESK ============ -->
-    <section class="desk" id="top" aria-labelledby="hero-title" data-desk>
-      <p class="desk__hint mono" aria-hidden="true">Drag things around. It's my desk.</p>
-
-      <article class="item card-intro" data-drag style="--x: 5%; --y: 15%; --r: -1deg;">
-        <span class="tape" aria-hidden="true"></span>
-        <p class="mono card-intro__kicker">Anna Klenóczki · UX/UI designer</p>
-        <h1 id="hero-title" class="card-intro__title">
-          Good products feel like <mark>a friend.</mark> I design <em>the ones that do.</em>
-        </h1>
-        <p class="card-intro__sub">Apps and websites that are clear, kind and a little bit fun.</p>
-        <div class="card-intro__actions">
-          <a class="btn btn--ink" href="#work">See my work</a>
-          <a class="btn btn--ghost" href="#about">About me</a>
+    <!-- ============ HERO: statement + desk ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title" data-desk>
+      <div class="wrap hero__grid">
+        <div class="hero__text">
+          <p class="mono hero__kicker">Anna Klenóczki — UX/UI designer</p>
+          <h1 id="hero-title" class="hero__title">
+            Good products feel like <mark>a friend.</mark> I design <em>the ones that do.</em>
+          </h1>
+          <p class="hero__sub">I turn research into products that are clear, kind and easy to love, for apps and websites.</p>
+          <div class="hero__actions">
+            <a class="btn btn--ink" href="#work">See my work</a>
+            <a class="btn btn--ghost" href="#about">About me</a>
+          </div>
         </div>
-      </article>
-
-      <!-- Replace the placeholder with: <img src="assets/img/anna.jpg" alt="Anna Klenóczki"> -->
-      <figure class="item polaroid" data-drag style="--x: 57%; --y: 14%; --r: 3deg;">
-        <span class="tape" aria-hidden="true"></span>
-        <div class="polaroid__photo"><span class="mono">your photo</span></div>
-        <figcaption class="mono">That's me, Anna</figcaption>
-      </figure>
-
-      <aside class="item sticky" data-drag style="--x: 77%; --y: 34%; --r: -2deg;" aria-label="What I'm doing now">
-        <p class="mono sticky__label">Now</p>
-        <p class="sticky__text">[Working on a banking app redesign.]</p>
-        <p class="sticky__text">[Looking for my next product design role.]</p>
-      </aside>
-
-      <div class="item sticker" data-drag style="--x: 81%; --y: 70%; --r: 6deg;" aria-hidden="true">
-        <img src="assets/img/logo-mark-blush.svg" alt="" width="52" height="62">
       </div>
 
-      <a class="item screen-card" data-drag href="work/case-study.html" style="--x: 50%; --y: 58%; --r: -2deg; --tone: var(--pink);">
-        <svg class="mock" viewBox="0 0 400 260" aria-hidden="true"><use href="#mockup"/></svg>
-        <span class="mono screen-card__cap">01 · [Project name] ↗</span>
-      </a>
+      <!-- The desk: these pieces can be dragged; "Tidy up" puts them back -->
+      <div class="desk" aria-label="My desk">
+        <!-- Replace the placeholder with: <img src="assets/img/anna.jpg" alt="Anna Klenóczki"> -->
+        <figure class="item polaroid" data-drag style="--r: -3deg;">
+          <span class="tape" aria-hidden="true"></span>
+          <div class="polaroid__photo"><span class="mono">Your photo</span></div>
+          <figcaption class="mono">That's me, Anna</figcaption>
+        </figure>
 
-      <div class="toolbar" role="toolbar" aria-label="Desk">
-        <button class="toolbar__btn toolbar__btn--main" type="button" data-tidy>Tidy up</button>
-        <a class="toolbar__btn" href="#work">See all work</a>
+        <aside class="item sticky" data-drag style="--r: 2deg;" aria-label="What I'm doing now">
+          <p class="mono sticky__label">Now</p>
+          <p class="sticky__text">[Working on a banking app redesign.]</p>
+          <p class="sticky__text">[Looking for my next product role.]</p>
+        </aside>
+
+        <a class="item screen-card" data-drag href="work/case-study.html" style="--r: -1.5deg; --tone: var(--pink);">
+          <svg class="mock" viewBox="0 0 400 260" aria-hidden="true"><use href="#mockup"/></svg>
+          <span class="mono screen-card__cap">01 · [Project name] ↗</span>
+        </a>
+
+        <div class="item sticker" data-drag style="--r: 5deg;" aria-hidden="true">
+          <img src="assets/img/logo-mark-blush.svg" alt="" width="46" height="55">
+        </div>
+      </div>
+
+      <div class="wrap hero__foot">
+        <p class="mono desk__hint" aria-hidden="true">Drag the things on my desk.</p>
+        <div class="toolbar" role="toolbar" aria-label="Desk">
+          <button class="toolbar__btn toolbar__btn--main" type="button" data-tidy>Tidy up</button>
+          <a class="toolbar__btn" href="#work">See all work</a>
+        </div>
       </div>
     </section>
 
     <!-- ============ TICKER ============ -->
     <section class="ticker" aria-label="What I design with">
-      <p class="ticker__line">
+      <p class="wrap ticker__line">
         <span>Designing with</span>
         <span class="ticker__chip" aria-hidden="true"><img src="assets/img/logo-mark.svg" alt="" width="34" height="40"></span>
         <span class="ticker__words" data-ticker>
@@ -96,61 +101,72 @@
       </p>
     </section>
 
-    <!-- ============ WORK INDEX ============ -->
-    <section class="work" id="work" aria-labelledby="work-title">
-      <div class="work__head">
-        <p class="mono kicker">Selected work · <span data-count>4</span> projects</p>
-        <h2 id="work-title" class="display">Things I've <em>made</em></h2>
-      </div>
+    <!-- ============ WORK ============ -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="mono section__label">Selected work</p>
+          <div class="section__main">
+            <h2 id="work-title" class="display">Work that <em>moved the numbers</em></h2>
+            <div class="filters" role="group" aria-label="Filter projects">
+              <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All<sup data-count>4</sup></button>
+              <button type="button" class="filter" data-filter="research" aria-pressed="false">UX research<sup>2</sup></button>
+              <button type="button" class="filter" data-filter="mobile" aria-pressed="false">Mobile app<sup>2</sup></button>
+              <button type="button" class="filter" data-filter="web" aria-pressed="false">Website<sup>2</sup></button>
+              <button type="button" class="filter" data-filter="system" aria-pressed="false">Design system<sup>1</sup></button>
+            </div>
+          </div>
+        </header>
 
-      <div class="filters" role="group" aria-label="Filter projects">
-        <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All<sup>4</sup></button>
-        <button type="button" class="filter" data-filter="research" aria-pressed="false">UX research<sup>2</sup></button>
-        <button type="button" class="filter" data-filter="mobile" aria-pressed="false">Mobile app<sup>2</sup></button>
-        <button type="button" class="filter" data-filter="web" aria-pressed="false">Website<sup>2</sup></button>
-        <button type="button" class="filter" data-filter="system" aria-pressed="false">Design system<sup>1</sup></button>
+        <!-- Each row: data-tags (filters), --tone (hover color), and a result.
+             For a real preview image, add data-img="assets/img/projects/NAME.png" to the <li>. -->
+        <ol class="index" data-index>
+          <li class="row" data-tags="research mobile" style="--tone: var(--pink);">
+            <a href="work/case-study.html">
+              <span class="row__num mono">01</span>
+              <span class="row__main">
+                <span class="row__name">[Project name]</span>
+                <span class="row__meta mono">UX case study · Mobile app · 2026</span>
+              </span>
+              <span class="row__result"><strong>[+32%]</strong><span class="mono">[sign-ups]</span></span>
+              <span class="row__arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="row" data-tags="web research" style="--tone: var(--butter);">
+            <a href="work/case-study.html">
+              <span class="row__num mono">02</span>
+              <span class="row__main">
+                <span class="row__name">[Project name]</span>
+                <span class="row__meta mono">Responsive website · Research · 2025</span>
+              </span>
+              <span class="row__result"><strong>[-40%]</strong><span class="mono">[support tickets]</span></span>
+              <span class="row__arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="row" data-tags="web system" style="--tone: var(--lime);">
+            <a href="work/case-study.html">
+              <span class="row__num mono">03</span>
+              <span class="row__main">
+                <span class="row__name">[Project name]</span>
+                <span class="row__meta mono">Redesign · Design system · 2025</span>
+              </span>
+              <span class="row__result"><strong>[2×]</strong><span class="mono">[faster handoff]</span></span>
+              <span class="row__arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li class="row" data-tags="mobile" style="--tone: var(--peri);">
+            <a href="work/case-study.html">
+              <span class="row__num mono">04</span>
+              <span class="row__main">
+                <span class="row__name">[Project name]</span>
+                <span class="row__meta mono">Concept app · UI design · 2024</span>
+              </span>
+              <span class="row__result"><strong>[4.7/5]</strong><span class="mono">[usability score]</span></span>
+              <span class="row__arrow" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ol>
       </div>
-
-      <!-- Each row: data-tags (for filters) and --tone (its color).
-           For a real image, add data-img="assets/img/projects/NAME.png" to the <li>. -->
-      <ol class="index" data-index>
-        <li class="row" data-tags="research mobile" style="--tone: var(--pink);">
-          <a href="work/case-study.html">
-            <span class="row__num mono">01</span>
-            <span class="row__name">[Project name]</span>
-            <span class="row__meta mono">UX case study · Mobile app</span>
-            <span class="row__year mono">2026</span>
-            <span class="row__arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-        <li class="row" data-tags="web research" style="--tone: var(--tangerine);">
-          <a href="work/case-study.html">
-            <span class="row__num mono">02</span>
-            <span class="row__name">[Project name]</span>
-            <span class="row__meta mono">Responsive website · Research</span>
-            <span class="row__year mono">2025</span>
-            <span class="row__arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-        <li class="row" data-tags="web system" style="--tone: var(--lime);">
-          <a href="work/case-study.html">
-            <span class="row__num mono">03</span>
-            <span class="row__name">[Project name]</span>
-            <span class="row__meta mono">Redesign · Design system</span>
-            <span class="row__year mono">2025</span>
-            <span class="row__arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-        <li class="row" data-tags="mobile" style="--tone: var(--peri);">
-          <a href="work/case-study.html">
-            <span class="row__num mono">04</span>
-            <span class="row__name">[Project name]</span>
-            <span class="row__meta mono">Concept app · UI design</span>
-            <span class="row__year mono">2024</span>
-            <span class="row__arrow" aria-hidden="true">↗</span>
-          </a>
-        </li>
-      </ol>
 
       <div class="preview" data-preview aria-hidden="true">
         <svg class="mock" viewBox="0 0 400 260"><use href="#mockup"/></svg>
@@ -158,29 +174,31 @@
     </section>
 
     <!-- ============ PROCESS ============ -->
-    <section class="process" id="process" aria-labelledby="process-title">
-      <div class="process__inner">
-        <div class="process__head">
-          <p class="mono kicker">How I work</p>
-          <h2 id="process-title" class="display">From a fuzzy question to <em>a product people love</em></h2>
-        </div>
+    <section class="section section--paper" id="process" aria-labelledby="process-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="mono section__label">How I work</p>
+          <div class="section__main">
+            <h2 id="process-title" class="display">From a fuzzy question to <em>a product people love</em></h2>
+          </div>
+        </header>
         <ol class="steps">
-          <li class="step" style="--c: var(--pink); --r: -2deg;">
+          <li class="step" style="--c: var(--pink);">
             <span class="step__num">1</span>
             <h3>Listen</h3>
             <p>Interviews, surveys and analytics, to learn what people actually need.</p>
           </li>
-          <li class="step" style="--c: var(--butter); --r: 1.5deg;">
+          <li class="step" style="--c: var(--butter);">
             <span class="step__num">2</span>
             <h3>Map</h3>
             <p>Journeys, flows and structure, so the product makes sense before it looks good.</p>
           </li>
-          <li class="step" style="--c: var(--peri); --r: -1deg;">
+          <li class="step" style="--c: var(--peri);">
             <span class="step__num">3</span>
             <h3>Make</h3>
             <p>Wireframes, UI and clickable prototypes, built on a tidy design system.</p>
           </li>
-          <li class="step" style="--c: var(--tangerine); --r: 2deg;">
+          <li class="step" style="--c: var(--tangerine);">
             <span class="step__num">4</span>
             <h3>Test</h3>
             <p>Usability tests with real people, then another round until it feels easy.</p>
@@ -190,93 +208,96 @@
     </section>
 
     <!-- ============ ABOUT ============ -->
-    <section class="about" id="about" aria-labelledby="about-title">
-      <div class="about__visual">
-        <!-- Replace the placeholder with: <img src="assets/img/anna.jpg" alt="Anna Klenóczki"> -->
-        <div class="arch-photo"><span class="mono">your photo</span></div>
-        <div class="about__block" aria-hidden="true"></div>
-      </div>
-      <div class="about__body">
-        <p class="mono kicker">About</p>
-        <h2 id="about-title" class="display about__title">Hi, I'm Anna. I listen as much as I design, and I like to see <mark>both sides</mark> of a problem.</h2>
-        <p>[Your bio. Two or three sentences about who you are, how you got into UX, and what kind of problems you love to solve.]</p>
-        <p>[A second short paragraph: how you work with people, what you care about, or something personal.]</p>
-
-        <ul class="tags" aria-label="How I work">
-          <li style="--c: var(--butter);">Playful</li>
-          <li style="--c: var(--pink);">Warm</li>
-          <li style="--c: var(--peri);">Friendly</li>
-          <li style="--c: var(--lime);">Empathetic</li>
-          <li style="--c: var(--tangerine);">Bold</li>
-        </ul>
-
-        <div class="about__cols">
-          <div>
-            <h3 class="mono">Tools</h3>
-            <ul class="mono-list">
-              <li>Figma</li>
-              <li>FigJam</li>
-              <li>[Maze]</li>
-              <li>[Notion]</li>
-            </ul>
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="mono section__label">About</p>
+          <div class="section__main">
+            <h2 id="about-title" class="display">I listen as much as I design, and I like to see <em>both sides</em> of a problem.</h2>
           </div>
-          <div>
-            <h3 class="mono">Experience</h3>
-            <ul class="mono-list exp">
-              <li><span>[Role], [Company]</span><span>[Year]–now</span></li>
-              <li><span>[Role], [Company]</span><span>[Year]–[Year]</span></li>
-              <li><span>[Course or degree], [School]</span><span>[Year]</span></li>
-            </ul>
+        </header>
+
+        <div class="about">
+          <!-- Replace the placeholder with: <img src="assets/img/anna.jpg" alt="Anna Klenóczki"> -->
+          <figure class="about__photo">
+            <div class="about__img"><span class="mono">Your photo</span></div>
+          </figure>
+
+          <div class="about__text">
+            <p class="about__lead">[Your bio. Two or three sentences about who you are, how you got into UX, and what kind of problems you love to solve.]</p>
+            <p>[A second short paragraph: how you work with people and what you care about.]</p>
+            <p class="about__facts mono">[X] years in UX · [City], open to remote · <a href="#">Download CV ↗</a></p>
           </div>
         </div>
 
-        <p class="mono about__note">P.S. My name reads the same forwards and backwards. So does my logo: turn it 180° and it doesn't change.</p>
+        <!-- Values from the ANNA logo story -->
+        <ul class="values">
+          <li class="value">
+            <span class="value__mark" aria-hidden="true" style="--c: var(--pink);"></span>
+            <h3>Balance</h3>
+            <p>Two halves mirror each other, and neither is more important. I listen as much as I talk, and see a situation from both sides.</p>
+          </li>
+          <li class="value">
+            <span class="value__mark" aria-hidden="true" style="--c: var(--lime);"></span>
+            <h3>Consistency</h3>
+            <p>Whichever way you look at it, it's still me. What you see is what you get, in my work and in how I work with you.</p>
+          </li>
+          <li class="value">
+            <span class="value__mark" aria-hidden="true" style="--c: var(--tangerine);"></span>
+            <h3>Character</h3>
+            <p>Warm and friendly, with sharp, clean edges. Approachable, but I mean business.</p>
+          </li>
+        </ul>
       </div>
     </section>
 
     <!-- ============ CONTACT ============ -->
     <section class="contact" id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title" class="contact__title">Let's <em>talk</em></h2>
-      <p class="contact__intro">Have a project, a role or just a question? Write to me, I answer every message.</p>
-      <a class="btn btn--ink btn--big" href="mailto:hello@example.com">hello@example.com ↗</a>
-      <ul class="mono contact__social">
-        <li><a href="#">[LinkedIn]</a></li>
-        <li><a href="#">[Behance]</a></li>
-        <li><a href="#">[Dribbble]</a></li>
-      </ul>
+      <div class="wrap contact__grid">
+        <p class="mono section__label">Contact</p>
+        <div class="contact__main">
+          <h2 id="contact-title" class="contact__title">Let's <em>talk.</em></h2>
+          <div class="contact__row">
+            <p class="contact__intro">Hiring, or have a project in mind? Write to me, I answer every message.</p>
+            <a class="btn btn--ink btn--big" href="mailto:hello@example.com">hello@example.com ↗</a>
+          </div>
+          <ul class="mono contact__social">
+            <li><a href="#">[LinkedIn]</a></li>
+            <li><a href="#">[Behance]</a></li>
+            <li><a href="#">[Dribbble]</a></li>
+            <li><a href="#">[CV]</a></li>
+          </ul>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="footer">
     <p class="footer__word" aria-hidden="true">ANNA</p>
-    <div class="footer__row mono">
+    <div class="wrap footer__row mono">
       <span>© <span data-year>2026</span> Anna Klenóczki</span>
-      <span>Designed by Anna</span>
       <a href="#top">Back to top ↑</a>
     </div>
   </footer>
 
-  <!-- Shared drawings -->
+  <!-- Placeholder project screen drawing. Colors come from --tone. -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="mockup" viewBox="0 0 400 260">
       <rect width="400" height="260" fill="var(--tone, #FFC3CC)"/>
       <g transform="rotate(-3 200 140)">
-        <rect x="46" y="54" width="250" height="170" rx="10" fill="#FFF6EC"/>
+        <rect x="46" y="54" width="250" height="170" rx="10" fill="#FFFCF7"/>
         <rect x="46" y="54" width="250" height="18" rx="9" fill="#28301C"/>
-        <circle cx="58" cy="63" r="3" fill="#FFE38A"/><circle cx="68" cy="63" r="3" fill="#FF5CA8"/>
         <rect x="64" y="92" width="110" height="12" rx="6" fill="#28301C"/>
-        <rect x="64" y="112" width="84" height="6" rx="3" fill="#E6D9C8"/>
-        <rect x="64" y="124" width="96" height="6" rx="3" fill="#E6D9C8"/>
+        <rect x="64" y="112" width="84" height="6" rx="3" fill="#E6DCCB"/>
+        <rect x="64" y="124" width="96" height="6" rx="3" fill="#E6DCCB"/>
         <rect x="64" y="146" width="58" height="18" rx="9" fill="#FF6B2C"/>
-        <rect x="190" y="92" width="88" height="110" rx="44" fill="#FF5CA8"/>
+        <rect x="190" y="92" width="88" height="110" rx="12" fill="#354A37"/>
       </g>
       <g transform="rotate(6 320 160)">
-        <rect x="262" y="70" width="104" height="176" rx="18" fill="#FFF6EC"/>
+        <rect x="262" y="70" width="104" height="176" rx="18" fill="#FFFCF7"/>
         <rect x="274" y="84" width="80" height="62" rx="10" fill="#D2DB76"/>
         <rect x="274" y="156" width="56" height="7" rx="3.5" fill="#28301C"/>
-        <rect x="274" y="169" width="70" height="5" rx="2.5" fill="#E6D9C8"/>
-        <rect x="274" y="184" width="36" height="22" rx="6" fill="#FFE38A"/>
-        <rect x="318" y="184" width="36" height="22" rx="6" fill="#9DB2F2"/>
+        <rect x="274" y="169" width="70" height="5" rx="2.5" fill="#E6DCCB"/>
         <rect x="274" y="216" width="80" height="16" rx="8" fill="#28301C"/>
       </g>
     </symbol>
