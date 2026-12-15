@@ -54,6 +54,11 @@ idx = idx.replace('\n</style>', extra + '\n</style>', 1)
 # Inline JS at end of body
 idx = idx.replace('</body>', '  <script>\n' + js + '\n  </script>\n</body>')
 idx = idx.replace('<meta name="claude:search"', '<meta name="claude:search"')  # keep
+# Embed real photos so the single file works on its own
+import base64
+for img in sorted((R/'assets/img').glob('*.jpg')):
+    uri = 'data:image/jpeg;base64,' + base64.b64encode(img.read_bytes()).decode()
+    idx = idx.replace(f'src="assets/img/{img.name}"', f'src="{uri}"')
 out = R/'standalone/anna-klenoczki-portfolio.html'
 out.write_text(idx)
 print(out, len(idx)//1024, 'KB')
