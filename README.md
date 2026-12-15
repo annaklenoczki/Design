@@ -17,3 +17,8 @@ A plain HTML/CSS site, with no build step. Open `index.html` in a browser to vie
 - **Your photo:** put it in `assets/img/`, then replace the placeholder `<div class="polaroid__photo">` and `<div class="arch-photo">` contents with
   `<img src="assets/img/anna.jpg" alt="Anna Klenóczki">`.
 - **Text in [brackets]** is placeholder copy.
+
+## Single-file version
+`standalone/anna-klenoczki-portfolio.html` is the whole site in one file (styles, scripts,
+logo and the case-study view built in). Regenerate it after changes with:
+`python3 tools/build-single.py`
