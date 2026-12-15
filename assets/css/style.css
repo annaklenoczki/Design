@@ -386,6 +386,12 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
 .footer { background: var(--ink); color: var(--cream); padding: 1.5rem 0; overflow: hidden; }
 /* The footer word is drawn with the logo's own letters: its top row (A N) beside its bottom row (N A) */
 .footer__word { display: block; width: var(--page); height: auto; margin: clamp(1.5rem, 4vw, 3rem) auto 0; color: var(--pink); }
+.footer__surname {
+  width: var(--page); margin: .4rem auto 0; text-align: right;
+  font-family: var(--display); font-style: italic; font-weight: 400;
+  font-size: clamp(2.5rem, 8vw, 7.5rem); line-height: 1; letter-spacing: -0.03em;
+  color: var(--pink);
+}
 .footer__row { display: flex; justify-content: space-between; gap: 1rem; margin-top: 1.75rem; }
 .footer__row a { text-decoration: none; }
 .footer__row a:hover { color: var(--pink); }
