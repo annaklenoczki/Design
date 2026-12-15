@@ -435,12 +435,14 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
   .row a:hover .row__num { padding-left: .25rem; }
   .preview { display: none; }
 
-  .about__photo { grid-column: 1 / 13; max-width: 320px; margin-bottom: 2rem; }
-  .about__text { grid-column: 1 / 13; }
+  .about__photo { grid-column: 1 / 5; }
+  .about__text { grid-column: 5 / 13; }
   .value, .value:first-child { grid-column: 1 / 13; margin-bottom: 2rem; }
 }
 
 @media (max-width: 560px) {
+  .about__photo { grid-column: 1 / 13; width: min(320px, 100%); margin: 0 auto 2rem; }
+  .about__text { grid-column: 1 / 13; }
   .pillnav { gap: .85rem; }
   .steps { grid-template-columns: 1fr; }
   .step { min-height: 0; }
