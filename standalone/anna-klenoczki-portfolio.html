@@ -123,6 +123,7 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
 }
 .topbar.is-scrolled { box-shadow: 0 10px 30px -22px rgba(40, 48, 28, .5); }
 .brand { display: flex; align-items: center; gap: .75rem; justify-self: start; text-decoration: none; }
+.brand__tile { display: block; width: 42px; height: 42px; flex: none; }
 .brand__text { font-size: .6875rem; }
 .pillnav { display: flex; gap: clamp(1.25rem, 3.2vw, 3rem); }
 .pillnav a {
@@ -615,7 +616,7 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
   <!-- ============ TOP BAR ============ -->
   <header class="topbar">
     <a class="brand" href="#top" aria-label="Anna Klenóczki, home">
-      <svg class="logo" width="28" height="33" viewBox="0 0 103 122" style="color:#354A37" aria-hidden="true"><use href="#anna-logo"/></svg>
+      <img class="brand__tile" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20197%20197%22%20role%3D%22img%22%20aria-label%3D%22ANNA%20logo%22%3E%0A%20%20%3Crect%20width%3D%22197%22%20height%3D%22197%22%20rx%3D%2246%22%20fill%3D%22%23FFC3CC%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%2898.5%2098.5%29%20scale%28.9%29%20translate%28-51.5%20-61%29%22%20fill%3D%22none%22%20stroke%3D%22%23354A37%22%20stroke-width%3D%2212%22%3E%0A%20%20%20%20%3Cg%20id%3D%22row%22%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M6%2056V24a18%2018%200%200%201%2036%200v32%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M61%2056V24a18%2018%200%200%201%2036%200v32%22/%3E%0A%20%20%20%20%20%20%3Cpath%20d%3D%22M0%2039.5h48%22%20stroke-width%3D%2210%22/%3E%0A%20%20%20%20%3C/g%3E%0A%20%20%20%20%3Cuse%20href%3D%22%23row%22%20transform%3D%22rotate%28180%2051.5%2061%29%22/%3E%0A%20%20%3C/g%3E%0A%3C/svg%3E%0A" alt="" width="42" height="42">
       <span class="brand__text mono">Anna Klenóczki<br>UX/UI designer</span>
     </a>
 

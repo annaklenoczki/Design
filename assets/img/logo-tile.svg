@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 197 197" role="img" aria-label="ANNA logo">
+  <rect width="197" height="197" rx="46" fill="#FFC3CC"/>
+  <g transform="translate(98.5 98.5) scale(.9) translate(-51.5 -61)" fill="none" stroke="#354A37" stroke-width="12">
+    <g id="row">
+      <path d="M6 56V24a18 18 0 0 1 36 0v32"/>
+      <path d="M61 56V24a18 18 0 0 1 36 0v32"/>
+      <path d="M0 39.5h48" stroke-width="10"/>
+    </g>
+    <use href="#row" transform="rotate(180 51.5 61)"/>
+  </g>
+</svg>

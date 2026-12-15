@@ -110,6 +110,7 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
 }
 .topbar.is-scrolled { box-shadow: 0 10px 30px -22px rgba(40, 48, 28, .5); }
 .brand { display: flex; align-items: center; gap: .75rem; justify-self: start; text-decoration: none; }
+.brand__tile { display: block; width: 42px; height: 42px; flex: none; }
 .brand__text { font-size: .6875rem; }
 .pillnav { display: flex; gap: clamp(1.25rem, 3.2vw, 3rem); }
 .pillnav a {

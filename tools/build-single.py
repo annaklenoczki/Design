@@ -53,6 +53,11 @@ idx = idx.replace('\n</style>', extra + '\n</style>', 1)
 # Inline JS at end of body
 idx = idx.replace('</body>', '  <script>\n' + js + '\n  </script>\n</body>')
 idx = idx.replace('<meta name="claude:search"', '<meta name="claude:search"')  # keep
+# Embed the logo tile as a data URI
+import urllib.parse
+tile = (R/'assets/img/logo-tile.svg').read_text()
+idx = idx.replace('src="assets/img/logo-tile.svg"', 'src="data:image/svg+xml,' + urllib.parse.quote(tile) + '"')
+
 # Embed real photos so the single file works on its own
 import base64
 for img in sorted((R/'assets/img').glob('*.jpg')):
