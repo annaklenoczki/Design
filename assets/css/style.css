@@ -251,8 +251,6 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
   line-height: 1;
   letter-spacing: -0.035em;
 }
-.ticker__chip { display: grid; place-items: center; width: .95em; height: .95em; border-radius: .18em; background: var(--blush); }
-.ticker__chip img { width: 50%; height: auto; }
 .ticker__words { display: inline-grid; height: 1.12em; overflow: hidden; min-width: 6.4em; }
 .ticker__words span { grid-area: 1 / 1; font-style: italic; font-weight: 400; transition: transform .7s cubic-bezier(.7, 0, .2, 1); transform: translateY(110%); }
 .ticker__words span:nth-child(1) { color: var(--pink); }

@@ -264,8 +264,6 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
   line-height: 1;
   letter-spacing: -0.035em;
 }
-.ticker__chip { display: grid; place-items: center; width: .95em; height: .95em; border-radius: .18em; background: var(--blush); }
-.ticker__chip img { width: 50%; height: auto; }
 .ticker__words { display: inline-grid; height: 1.12em; overflow: hidden; min-width: 6.4em; }
 .ticker__words span { grid-area: 1 / 1; font-style: italic; font-weight: 400; transition: transform .7s cubic-bezier(.7, 0, .2, 1); transform: translateY(110%); }
 .ticker__words span:nth-child(1) { color: var(--pink); }
@@ -605,7 +603,6 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
 }
 
 /* ---------- Single-file additions ---------- */
-.ticker__chip svg { width: 50%; height: auto; }
 .cs-view { position: fixed; inset: 0; z-index: 150; overflow-y: auto; background: var(--cream); }
 .cs-view:not(:target) { display: none; }
 .cs-view .cs-hero { padding-top: clamp(3rem, 8vw, 5rem); }
@@ -692,7 +689,6 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
     <section class="ticker" aria-label="What I design with">
       <p class="wrap ticker__line">
         <span>Designing with</span>
-        <span class="ticker__chip" aria-hidden="true"><svg class="logo" width="34" height="40" viewBox="0 0 103 122" style="color:#354A37" aria-hidden="true"><use href="#anna-logo"/></svg></span>
         <span class="ticker__words" data-ticker>
           <span>empathy</span>
           <span>research</span>

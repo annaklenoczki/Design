@@ -44,7 +44,6 @@ idx = idx.replace('<svg width="0" height="0" style="position:absolute" aria-hidd
 # Extra CSS for single-file mode
 extra = '''
 /* ---------- Single-file additions ---------- */
-.ticker__chip svg { width: 50%; height: auto; }
 .cs-view { position: fixed; inset: 0; z-index: 150; overflow-y: auto; background: var(--cream); }
 .cs-view:not(:target) { display: none; }
 .cs-view .cs-hero { padding-top: clamp(3rem, 8vw, 5rem); }
