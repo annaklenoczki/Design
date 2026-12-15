@@ -117,6 +117,13 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
   padding: .9rem max(var(--gutter), (100% - 1320px) / 2);
   pointer-events: none;
 }
+.topbar { transition: background-color .25s ease, box-shadow .25s ease; }
+.topbar.is-scrolled {
+  pointer-events: auto;
+  background: rgba(247, 241, 232, .9);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 1px 0 rgba(40, 48, 28, .12);
+}
 .topbar > * { pointer-events: auto; }
 .brand { display: flex; align-items: center; gap: .75rem; justify-self: start; text-decoration: none; }
 .brand__text { font-size: .6875rem; }
@@ -1160,6 +1167,15 @@ const desktopDesk = window.matchMedia('(min-width: 821px)');
 })();
 
 document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
+
+/* Topbar: solid background once the page scrolls, so text never overlaps */
+(() => {
+  const bar = document.querySelector('.topbar');
+  if (!bar) return;
+  const update = () => bar.classList.toggle('is-scrolled', window.scrollY > 8);
+  update();
+  window.addEventListener('scroll', update, { passive: true });
+})();
 
   </script>
 </body>

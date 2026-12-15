@@ -159,3 +159,12 @@ const desktopDesk = window.matchMedia('(min-width: 821px)');
 })();
 
 document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
+
+/* Topbar: solid background once the page scrolls, so text never overlaps */
+(() => {
+  const bar = document.querySelector('.topbar');
+  if (!bar) return;
+  const update = () => bar.classList.toggle('is-scrolled', window.scrollY > 8);
+  update();
+  window.addEventListener('scroll', update, { passive: true });
+})();
