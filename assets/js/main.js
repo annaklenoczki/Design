@@ -83,7 +83,14 @@ const desktopDesk = window.matchMedia('(min-width: 821px)');
     cur.classList.add('is-out');
     next.classList.remove('is-out');
     next.classList.add('is-in');
-    setTimeout(() => cur.classList.remove('is-out'), 650);
+    // Once it has rolled out of view, move it back below without animating,
+    // so a word never travels back down through the window.
+    setTimeout(() => {
+      cur.classList.add('is-reset');
+      cur.classList.remove('is-out');
+      void cur.offsetHeight;
+      cur.classList.remove('is-reset');
+    }, 800);
   }, 2000);
 })();
 

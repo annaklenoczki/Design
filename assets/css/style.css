@@ -261,6 +261,7 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
 .ticker__words span:nth-child(5) { color: var(--tangerine); }
 .ticker__words span.is-in { transform: translateY(0); }
 .ticker__words span.is-out { transform: translateY(-110%); }
+.ticker__words span.is-reset { transition: none; }
 
 /* ---------- Sections: shared grid ---------- */
 .section { padding: var(--section) 0; }
