@@ -329,17 +329,18 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
 
 /* ---------- Process ---------- */
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--gap); }
+/* Each card shares the list's rows (subgrid), so every title sits on the same line */
 .step {
-  display: flex; flex-direction: column;
-  min-height: 21rem;
+  display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0;
+  align-content: start;
   padding: 1.75rem 1.6rem 2rem;
   background: var(--c);
   border-radius: var(--radius);
   transition: transform .35s cubic-bezier(.2, .8, .2, 1);
 }
 .step:hover { transform: translateY(-6px); }
-.step__num { font-family: var(--display); font-weight: 400; font-style: italic; font-size: 4.25rem; line-height: .8; }
-.step h3 { margin-top: auto; padding-top: 2.5rem; font-size: 2.3rem; line-height: 1; letter-spacing: -0.02em; }
+.step__num { font-family: var(--display); font-weight: 400; font-style: italic; font-size: 4.25rem; line-height: .8; padding-bottom: 7.5rem; }
+.step h3 { align-self: end; font-size: 2.3rem; line-height: 1; letter-spacing: -0.02em; }
 .step p { margin-top: .75rem; font-size: 1rem; }
 
 /* ---------- About ---------- */
@@ -395,7 +396,7 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
   .hero__text { grid-column: 1 / 8; }
   .desk { width: 42%; }
   .steps { grid-template-columns: repeat(2, 1fr); }
-  .step { min-height: 17rem; }
+  .step__num { padding-bottom: 5rem; }
   .section__label { grid-column: 1 / 13; border-top: 0; padding-top: 0; margin-bottom: 1rem; }
   .section__main, .contact__main { grid-column: 1 / 13; }
   .row__num { grid-column: 1 / 2; }
@@ -445,8 +446,7 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
   .about__text { grid-column: 1 / 13; }
   .pillnav { gap: .85rem; }
   .steps { grid-template-columns: 1fr; }
-  .step { min-height: 0; }
-  .step h3 { padding-top: 1.75rem; }
+  .step__num { padding-bottom: 2.5rem; }
   .ticker__words { min-width: 0; flex-basis: 100%; }
   .contact__row { align-items: flex-start; }
 }
