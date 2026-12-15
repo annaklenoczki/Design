@@ -8,7 +8,7 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..900,0..100,0..1;1,9..144,400..900,0..100,0..1&family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Geist+Mono:wght@400;500&family=Nothing+You+Could+Do&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Geist:wght@400..600&family=Geist+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="assets/css/style.css">
   <script src="assets/js/main.js" defer></script>
 </head>
@@ -38,9 +38,9 @@
   <main id="main">
     <!-- ============ HERO: THE DESK ============ -->
     <section class="desk" id="top" aria-labelledby="hero-title" data-desk>
-      <p class="desk__hint script" aria-hidden="true">psst… drag things around, it's my desk</p>
+      <p class="desk__hint mono" aria-hidden="true">Drag things around. It's my desk.</p>
 
-      <article class="item card-intro" data-drag style="--x: 4%; --y: 13%; --r: -1.5deg;">
+      <article class="item card-intro" data-drag style="--x: 5%; --y: 15%; --r: -1deg;">
         <span class="tape" aria-hidden="true"></span>
         <p class="mono card-intro__kicker">Anna Klenóczki · UX/UI designer</p>
         <h1 id="hero-title" class="card-intro__title">
@@ -48,45 +48,32 @@
         </h1>
         <p class="card-intro__sub">Apps and websites that are clear, kind and a little bit fun.</p>
         <div class="card-intro__actions">
-          <a class="btn btn--tangerine" href="#work">See my work</a>
+          <a class="btn btn--ink" href="#work">See my work</a>
           <a class="btn btn--ghost" href="#about">About me</a>
         </div>
       </article>
 
       <!-- Replace the placeholder with: <img src="assets/img/anna.jpg" alt="Anna Klenóczki"> -->
-      <figure class="item polaroid" data-drag style="--x: 56%; --y: 12%; --r: 5deg;">
+      <figure class="item polaroid" data-drag style="--x: 57%; --y: 14%; --r: 3deg;">
         <span class="tape" aria-hidden="true"></span>
         <div class="polaroid__photo"><span class="mono">your photo</span></div>
-        <figcaption class="script">that's me ☺</figcaption>
+        <figcaption class="mono">That's me, Anna</figcaption>
       </figure>
 
-      <aside class="item sticky" data-drag style="--x: 77%; --y: 29%; --r: -4deg;" aria-label="What I'm doing now">
+      <aside class="item sticky" data-drag style="--x: 77%; --y: 34%; --r: -2deg;" aria-label="What I'm doing now">
         <p class="mono sticky__label">Now</p>
         <p class="sticky__text">[Working on a banking app redesign.]</p>
         <p class="sticky__text">[Looking for my next product design role.]</p>
       </aside>
 
-      <div class="item sticker" data-drag style="--x: 47%; --y: 73%; --r: -9deg;" aria-hidden="true">
+      <div class="item sticker" data-drag style="--x: 81%; --y: 70%; --r: 6deg;" aria-hidden="true">
         <img src="assets/img/logo-mark-blush.svg" alt="" width="52" height="62">
       </div>
 
-      <a class="item screen-card" data-drag href="work/case-study.html" style="--x: 58%; --y: 60%; --r: 3deg; --tone: var(--peri);">
+      <a class="item screen-card" data-drag href="work/case-study.html" style="--x: 50%; --y: 58%; --r: -2deg; --tone: var(--pink);">
         <svg class="mock" viewBox="0 0 400 260" aria-hidden="true"><use href="#mockup"/></svg>
         <span class="mono screen-card__cap">01 · [Project name] ↗</span>
       </a>
-
-      <div class="item sunbadge" data-drag style="--x: 84%; --y: 64%; --r: -10deg;" aria-hidden="true">
-        <svg viewBox="0 0 200 200"><use href="#sunburst"/></svg>
-        <span>made<br>with joy</span>
-      </div>
-
-      <div class="item checker" data-drag style="--x: 33%; --y: 77%; --r: 7deg;" aria-hidden="true">
-        <span class="checker__label mono">notes</span>
-      </div>
-
-      <div class="item squiggle" data-drag style="--x: 87%; --y: 10%; --r: 0deg;" aria-hidden="true">
-        <svg viewBox="0 0 160 60"><path d="M8 40 C 20 6, 34 6, 44 30 S 70 56, 82 28 S 110 2, 122 28 S 146 54, 152 22"/></svg>
-      </div>
 
       <div class="toolbar" role="toolbar" aria-label="Desk">
         <button class="toolbar__btn toolbar__btn--main" type="button" data-tidy>Tidy up</button>
@@ -171,7 +158,7 @@
     </section>
 
     <!-- ============ PROCESS ============ -->
-    <section class="process scallop" id="process" aria-labelledby="process-title">
+    <section class="process" id="process" aria-labelledby="process-title">
       <div class="process__inner">
         <div class="process__head">
           <p class="mono kicker">How I work</p>
@@ -205,14 +192,13 @@
     <!-- ============ ABOUT ============ -->
     <section class="about" id="about" aria-labelledby="about-title">
       <div class="about__visual">
-        <svg class="about__sun" viewBox="0 0 200 200" aria-hidden="true"><use href="#sunburst"/></svg>
         <!-- Replace the placeholder with: <img src="assets/img/anna.jpg" alt="Anna Klenóczki"> -->
         <div class="arch-photo"><span class="mono">your photo</span></div>
-        <div class="about__checker" aria-hidden="true"></div>
+        <div class="about__block" aria-hidden="true"></div>
       </div>
       <div class="about__body">
         <p class="mono kicker">About</p>
-        <h2 id="about-title" class="display about__title">Hi, I'm Anna! I listen as much as I design, and I like to see <mark>both sides</mark> of a problem.</h2>
+        <h2 id="about-title" class="display about__title">Hi, I'm Anna. I listen as much as I design, and I like to see <mark>both sides</mark> of a problem.</h2>
         <p>[Your bio. Two or three sentences about who you are, how you got into UX, and what kind of problems you love to solve.]</p>
         <p>[A second short paragraph: how you work with people, what you care about, or something personal.]</p>
 
@@ -249,9 +235,8 @@
     </section>
 
     <!-- ============ CONTACT ============ -->
-    <section class="contact scallop" id="contact" aria-labelledby="contact-title">
-      <div class="contact__rays" aria-hidden="true"></div>
-      <h2 id="contact-title" class="contact__title">Let's talk</h2>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="contact__title">Let's <em>talk</em></h2>
       <p class="contact__intro">Have a project, a role or just a question? Write to me, I answer every message.</p>
       <a class="btn btn--ink btn--big" href="mailto:hello@example.com">hello@example.com ↗</a>
       <ul class="mono contact__social">
@@ -266,7 +251,7 @@
     <p class="footer__word" aria-hidden="true">ANNA</p>
     <div class="footer__row mono">
       <span>© <span data-year>2026</span> Anna Klenóczki</span>
-      <span>Designed with joy</span>
+      <span>Designed by Anna</span>
       <a href="#top">Back to top ↑</a>
     </div>
   </footer>
@@ -294,20 +279,6 @@
         <rect x="318" y="184" width="36" height="22" rx="6" fill="#9DB2F2"/>
         <rect x="274" y="216" width="80" height="16" rx="8" fill="#28301C"/>
       </g>
-    </symbol>
-
-    <!-- Retro sun: tangerine rays around a butter disc -->
-    <symbol id="sunburst" viewBox="0 0 200 200">
-      <path id="ray" d="M100 0 L111 36 H89 Z" fill="#FF6B2C"/>
-      <use href="#ray" transform="rotate(22.5 100 100)"/><use href="#ray" transform="rotate(45 100 100)"/>
-      <use href="#ray" transform="rotate(67.5 100 100)"/><use href="#ray" transform="rotate(90 100 100)"/>
-      <use href="#ray" transform="rotate(112.5 100 100)"/><use href="#ray" transform="rotate(135 100 100)"/>
-      <use href="#ray" transform="rotate(157.5 100 100)"/><use href="#ray" transform="rotate(180 100 100)"/>
-      <use href="#ray" transform="rotate(202.5 100 100)"/><use href="#ray" transform="rotate(225 100 100)"/>
-      <use href="#ray" transform="rotate(247.5 100 100)"/><use href="#ray" transform="rotate(270 100 100)"/>
-      <use href="#ray" transform="rotate(292.5 100 100)"/><use href="#ray" transform="rotate(315 100 100)"/>
-      <use href="#ray" transform="rotate(337.5 100 100)"/>
-      <circle cx="100" cy="100" r="60" fill="#FFE38A"/>
     </symbol>
   </svg>
 </body>

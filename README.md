@@ -6,7 +6,7 @@ A plain HTML/CSS site, with no build step. Open `index.html` in a browser to vie
 - `index.html`: home page (hero, work, services, about, contact)
 - `work/case-study.html`: case-study template. Copy it once per project.
 - `assets/css/style.css`: all styles. Colors and fonts are at the top (`:root`).
-  Fonts: Fraunces (headlines), Bricolage Grotesque (text), Geist Mono (small labels).
+  Fonts: Fraunces (headlines), Geist (text), Geist Mono (small labels).
   Text is always dark green `--ink`. The bright colors are backgrounds only, which keeps everything readable.
 - `assets/img/`: logo, favicon, and `projects/` for your project images
 - `.claude/skills/`: design skills Claude uses in this repo (frontend-design and UI UX Pro Max)
