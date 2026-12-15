@@ -359,6 +359,7 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
 .about__text p { max-width: 60ch; color: var(--ink-2); font-size: 1.125rem; }
 .about__text p + p { margin-top: 1rem; }
 .about__text .about__lead { font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.4; color: var(--ink); }
+.about__text p strong { color: var(--ink); font-weight: 500; }
 .about__text .about__facts { margin-top: 2rem; font-size: .75rem; color: var(--ink); }
 .about__facts a { text-decoration-thickness: 1px; text-underline-offset: .25em; }
 
