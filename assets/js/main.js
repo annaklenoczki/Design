@@ -175,3 +175,8 @@ document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = new 
   update();
   window.addEventListener('scroll', update, { passive: true });
 })();
+
+// Respect reduced motion: stop autoplaying videos and show controls instead
+if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+}

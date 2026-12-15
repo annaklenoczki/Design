@@ -106,6 +106,14 @@
 .cs-section p strong { color: var(--ink); font-weight: 500; }
 .cs-image figcaption { margin-top: .6rem; color: var(--ink-2); }
 
+.cs-video { margin: 2rem 0; }
+.cs-video video {
+  display: block; height: min(640px, 80vh); width: auto; max-width: 100%; margin: 0 auto;
+  border-radius: 17.5% / 8.5%;
+  filter: drop-shadow(0 24px 40px rgba(40, 48, 28, .18));
+}
+.cs-video figcaption { margin-top: 1rem; color: var(--ink-2); text-align: center; }
+
 .cs-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
 .cs-stats li { padding: 1rem 0; border-bottom: 1px solid var(--line); }
 .cs-stats strong { display: block; font-family: var(--display); font-weight: 400; font-size: clamp(2.6rem, 5vw, 4.5rem); line-height: 1; }
