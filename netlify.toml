@@ -1,4 +1,0 @@
-# Netlify: publish only the website files (not skills, tools or README).
-[build]
-  command = "rm -rf _site && mkdir _site && cp -r index.html assets work _site/"
-  publish = "_site"

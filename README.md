@@ -22,3 +22,10 @@ A plain HTML/CSS site, with no build step. Open `index.html` in a browser to vie
 `standalone/anna-klenoczki-portfolio.html` is the whole site in one file (styles, scripts,
 logo and the case-study view built in). Regenerate it after changes with:
 `python3 tools/build-single.py`
+
+## Hosting
+
+The live site is **https://annaklenoczki.com**, served by Cloudflare Workers (project `design`).
+Cloudflare is connected to this GitHub repo: every push to `main` rebuilds and publishes the site
+within a minute or two. `wrangler.jsonc` makes sure only `index.html`, `assets/` and `work/` are published.
+The domain is registered at Namecheap, with Cloudflare nameservers.
