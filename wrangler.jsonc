@@ -1,0 +1,11 @@
+// Cloudflare Workers: publish only the website files (not skills, tools or README).
+{
+  "name": "design",
+  "compatibility_date": "2026-12-01",
+  "build": {
+    "command": "rm -rf _site && mkdir _site && cp -r index.html assets work _site/"
+  },
+  "assets": {
+    "directory": "./_site"
+  }
+}
