@@ -5,13 +5,15 @@ A plain HTML/CSS site, with no build step. Open `index.html` in a browser to vie
 ## Files
 - `index.html`: home page (hero, work, services, about, contact)
 - `work/case-study.html`: case-study template. Copy it once per project.
-- `assets/css/style.css`: all styles. Brand colors and fonts are at the top (`:root`).
+- `assets/css/style.css`: all styles. Colors and fonts are at the top (`:root`).
+  Fonts: Fraunces (headlines), Bricolage Grotesque (text), Geist Mono (small labels).
+  Text is always dark green `--ink`. The bright colors are backgrounds only, which keeps everything readable.
 - `assets/img/`: logo, favicon, and `projects/` for your project images
 - `.claude/skills/`: design skills Claude uses in this repo (frontend-design and UI UX Pro Max)
 
 ## Swapping in real content
-- **Project thumbnails:** in `index.html`, replace a card's `<svg class="mock">…</svg>` with
-  `<img class="shot" src="assets/img/projects/NAME.png" alt="What the screens show">`.
-- **Your photo:** put it in `assets/img/`, then replace the `photo-placeholder` div with
+- **Project previews:** in `index.html`, add `data-img="assets/img/projects/NAME.png"` to a project's `<li class="row">`.
+  The preview that follows the cursor will show that image.
+- **Your photo:** put it in `assets/img/`, then replace the placeholder `<div class="polaroid__photo">` and `<div class="arch-photo">` contents with
   `<img src="assets/img/anna.jpg" alt="Anna Klenóczki">`.
 - **Text in [brackets]** is placeholder copy.
