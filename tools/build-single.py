@@ -23,6 +23,7 @@ idx = re.sub(r'<img src="assets/img/(logo-mark(?:-blush)?\.svg)" alt="" width="(
 
 # Head: inline CSS and favicon, drop external files
 idx = idx.replace('<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">', f'<link rel="icon" href="{FAVICON}" type="image/svg+xml">')
+idx = re.sub(r'\?v=\d+"', '"', idx)
 idx = idx.replace('<link rel="stylesheet" href="assets/css/style.css">', '<style>\n' + css + '\n</style>')
 idx = idx.replace('  <script src="assets/js/main.js" defer></script>\n', '')
 
