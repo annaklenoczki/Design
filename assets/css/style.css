@@ -407,6 +407,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .about__cols h3 { font-size: 1.25rem; margin-bottom: .75rem; }
 .plain-list li { font-size: 1rem; padding: .2rem 0; }
 .timeline li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; padding: .45rem 0; border-bottom: 1px dashed var(--line); }
+.timeline p { margin: 0; max-width: none; color: var(--ink); }
 .timeline span { color: var(--muted); font-size: .875rem; }
 
 /* ---------- Contact ---------- */
