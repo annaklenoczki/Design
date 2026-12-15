@@ -60,9 +60,12 @@ idx = idx.replace('src="assets/img/logo-tile.svg"', 'src="data:image/svg+xml,' +
 
 # Embed real photos so the single file works on its own
 import base64
-for img in sorted((R/'assets/img').glob('*.jpg')):
+for img in sorted((R/'assets/img').rglob('*.jpg')):
     uri = 'data:image/jpeg;base64,' + base64.b64encode(img.read_bytes()).decode()
-    idx = idx.replace(f'src="assets/img/{img.name}"', f'src="{uri}"')
+    rel = img.relative_to(R/'assets/img').as_posix()
+    for attr in ('src', 'data-img'):
+        for pre in ('assets/img/', '../assets/img/'):
+            idx = idx.replace(f'{attr}="{pre}{rel}"', f'{attr}="{uri}"')
 out = R/'standalone/anna-klenoczki-portfolio.html'
 out.write_text(idx)
 print(out, len(idx)//1024, 'KB')
