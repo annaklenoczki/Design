@@ -1,0 +1,106 @@
+/* Case study pages. Set --accent on <body> to the project's palette color. */
+
+.cs-hero {
+  width: min(860px, 100% - 2 * var(--gutter));
+  margin: 0 auto;
+  padding: clamp(3rem, 8vw, 5rem) 0 clamp(2rem, 5vw, 3rem);
+}
+
+.cs-back {
+  display: inline-flex; align-items: center; gap: .5rem;
+  font-weight: 600; font-size: 1rem; text-decoration: none;
+  margin-bottom: 2rem;
+}
+.cs-back svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.cs-back:hover { color: var(--tangerine); }
+
+.cs-title { font-size: clamp(3rem, 8vw, 5.5rem); line-height: 1; letter-spacing: -0.02em; }
+.cs-hero .tags { margin-top: 1.75rem; }
+
+.cs-cover {
+  width: var(--page);
+  margin: 0 auto;
+  border-radius: var(--radius-l);
+  overflow: hidden;
+  background: var(--accent);
+}
+.cs-cover img { width: 100%; }
+
+.cs-placeholder {
+  display: grid; place-items: center;
+  aspect-ratio: 16 / 9;
+  padding: 1rem;
+  font-family: var(--font-display); font-style: italic; font-size: 1.25rem;
+  color: var(--forest);
+  background: var(--accent);
+  text-align: center;
+}
+.cs-placeholder--short { aspect-ratio: 16 / 7; }
+
+.cs-facts {
+  width: min(860px, 100% - 2 * var(--gutter));
+  margin: clamp(2.5rem, 6vw, 4rem) auto 0;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid var(--line);
+}
+.cs-facts dt { font-size: .875rem; font-weight: 600; color: var(--muted); }
+.cs-facts dd { margin: .25rem 0 0; font-size: 1rem; }
+
+.cs-body { width: min(860px, 100% - 2 * var(--gutter)); margin: 0 auto; }
+
+.cs-section { padding-top: clamp(2.5rem, 6vw, 4rem); }
+.cs-section h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); margin-bottom: 1rem; }
+.cs-section p { max-width: 66ch; }
+
+.cs-quote {
+  margin: 2rem 0 0;
+  padding: 1.5rem 1.75rem;
+  border-left: 6px solid var(--tangerine);
+  background: var(--white);
+  border-radius: 0 var(--radius-m) var(--radius-m) 0;
+  font-family: var(--font-display); font-style: italic;
+  font-size: clamp(1.3rem, 2.6vw, 1.7rem); line-height: 1.35;
+}
+
+.cs-insights { margin: 1.5rem 0 0; padding: 0; list-style: none; counter-reset: insight; display: grid; gap: 1rem; }
+.cs-insights li {
+  counter-increment: insight;
+  position: relative;
+  padding: 1.25rem 1.5rem 1.25rem 4.25rem;
+  background: var(--white);
+  border-radius: var(--radius-m);
+}
+.cs-insights li::before {
+  content: counter(insight);
+  position: absolute; left: 1.25rem; top: 1.1rem;
+  display: grid; place-items: center;
+  width: 2.1rem; height: 2.1rem; border-radius: 50%;
+  background: var(--butter);
+  font-family: var(--font-display); font-weight: 600;
+}
+.cs-insights strong { display: block; }
+
+.cs-image { margin: clamp(2.5rem, 6vw, 4rem) 0 0; }
+.cs-image > :first-child { border-radius: var(--radius-m); overflow: hidden; }
+.cs-image figcaption { margin-top: .75rem; font-size: .875rem; color: var(--muted); }
+
+.cs-next {
+  width: min(860px, 100% - 2 * var(--gutter));
+  margin: var(--section) auto;
+}
+.cs-next a {
+  display: block;
+  padding: clamp(2rem, 5vw, 3rem);
+  background: var(--forest); color: var(--cream);
+  border-radius: var(--radius-l);
+  text-decoration: none;
+  transition: background-color .2s ease;
+}
+.cs-next a:hover { background: var(--ink); }
+.cs-next__label { display: block; color: var(--blush); font-weight: 600; font-size: 1rem; }
+.cs-next__name { display: block; margin-top: .4rem; font-family: var(--font-display); font-weight: 600; font-size: clamp(2rem, 5vw, 3.25rem); line-height: 1.05; }
+
+@media (max-width: 700px) {
+  .cs-facts { grid-template-columns: repeat(2, 1fr); }
+}

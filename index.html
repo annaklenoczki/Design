@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anna Klenóczki · UX/UI designer</title>
+  <meta name="description" content="Anna Klenóczki is a UX/UI designer who believes good products feel like a friend: clear, kind and a little bit fun.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=DM+Sans:opsz,wght@9..40,400..700&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="nav__logo" href="#top" aria-label="Anna Klenóczki, home">
+        <img src="assets/img/logo-mark.svg" alt="" width="26" height="31">
+      </a>
+      <ul class="nav__links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn--forest btn--small" href="#contact">Say hi</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__text">
+        <p class="hero__name">Anna <span>Klenóczki</span></p>
+        <h1 class="hero__title">Designing everyday <em>joy</em></h1>
+        <p class="hero__intro">I'm Anna, a UX designer who believes good products feel like a friend: clear, kind and a little bit fun.</p>
+        <div class="hero__actions">
+          <a class="btn btn--tangerine" href="#work">See my work</a>
+          <a class="btn btn--outline" href="#about">About me</a>
+        </div>
+      </div>
+
+      <div class="hero__art" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="arches">
+          <span class="arch arch--blush"></span>
+          <span class="arch arch--butter"></span>
+          <span class="arch arch--tangerine"></span>
+          <span class="arch arch--peri"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="work__head">
+        <div>
+          <h2 id="work-title" class="section-title">Selected work</h2>
+          <p class="subhead">UX case studies with a lot of heart</p>
+        </div>
+        <div class="carousel__controls">
+          <button class="round-btn" type="button" data-carousel="prev" aria-label="Previous project">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <button class="round-btn round-btn--filled" type="button" data-carousel="next" aria-label="Next project">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <ul class="carousel" data-carousel-track>
+        <!-- To use real screens: replace the <svg class="mock"> with
+             <img class="shot" src="assets/img/projects/your-image.png" alt="..."> -->
+        <li class="project" style="--block: var(--blush); --spot: var(--tangerine); --screen: var(--tangerine);">
+          <a class="project__link" href="work/case-study.html">
+            <div class="project__thumb">
+              <svg class="mock" viewBox="0 0 400 260" aria-hidden="true"><use href="#mockup"/></svg>
+            </div>
+            <h3 class="project__name">[Project name]</h3>
+            <p class="project__meta">UX case study · Mobile app</p>
+          </a>
+        </li>
+        <li class="project" style="--block: var(--butter); --spot: #8E9157; --screen: var(--forest);">
+          <a class="project__link" href="work/case-study.html">
+            <div class="project__thumb">
+              <svg class="mock" viewBox="0 0 400 260" aria-hidden="true"><use href="#mockup"/></svg>
+            </div>
+            <h3 class="project__name">[Project name]</h3>
+            <p class="project__meta">Responsive website · Research</p>
+          </a>
+        </li>
+        <li class="project" style="--block: var(--peri); --spot: #C3B5DC; --screen: var(--blush);">
+          <a class="project__link" href="work/case-study.html">
+            <div class="project__thumb">
+              <svg class="mock" viewBox="0 0 400 260" aria-hidden="true"><use href="#mockup"/></svg>
+            </div>
+            <h3 class="project__name">[Project name]</h3>
+            <p class="project__meta">Redesign · Usability testing</p>
+          </a>
+        </li>
+        <li class="project" style="--block: var(--forest); --spot: #4E6650; --screen: var(--butter);">
+          <a class="project__link" href="work/case-study.html">
+            <div class="project__thumb">
+              <svg class="mock" viewBox="0 0 400 260" aria-hidden="true"><use href="#mockup"/></svg>
+            </div>
+            <h3 class="project__name">[Project name]</h3>
+            <p class="project__meta">Concept app · UI design</p>
+          </a>
+        </li>
+      </ul>
+      <div class="carousel__dots" data-carousel-dots aria-hidden="true"></div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="services__inner">
+        <h2 id="services-title" class="section-title">How I can help</h2>
+        <p class="subhead">From the first question to the final pixel</p>
+        <ul class="services__list">
+          <li class="service">
+            <span class="icon-frame"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></span>
+            <h3>UX research</h3>
+            <p>Interviews, surveys and usability tests that show what people really need, not what we guess they need.</p>
+          </li>
+          <li class="service">
+            <span class="icon-frame"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 8a4.3 4.3 0 0 1 7.5 2.5c0 5.4-7.5 10-7.5 10z"/></svg></span>
+            <h3>UX strategy</h3>
+            <p>User flows, journeys and information architecture that make a product easy to understand from the first tap.</p>
+          </li>
+          <li class="service">
+            <span class="icon-frame"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 4.5l4 4L9 19H5v-4z"/><path d="M13 7l4 4"/></svg></span>
+            <h3>UI design</h3>
+            <p>Interfaces for mobile apps and websites that look warm, read clearly and work for everyone.</p>
+          </li>
+          <li class="service">
+            <span class="icon-frame"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.5"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8"/></svg></span>
+            <h3>Prototyping</h3>
+            <p>Clickable prototypes to test ideas early and share them with your team before anything gets built.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="about__photo">
+        <div class="about__checker" aria-hidden="true"></div>
+        <!-- Replace this placeholder with your photo:
+             <img src="assets/img/anna.jpg" alt="Anna Klenóczki"> -->
+        <div class="arch-frame">
+          <div class="photo-placeholder">Your photo here</div>
+        </div>
+      </div>
+      <div class="about__text">
+        <h2 id="about-title" class="section-title">Hi, I'm Anna</h2>
+        <p class="lead">[Your bio. Two or three sentences about who you are, how you got into UX, and what kind of problems you love to solve.]</p>
+        <p>[A second short paragraph: how you work with people, what you care about, or something personal that makes you, you.]</p>
+
+        <ul class="tags" aria-label="How I work">
+          <li class="tag tag--butter">Playful</li>
+          <li class="tag tag--blush">Warm</li>
+          <li class="tag tag--peri">Friendly</li>
+          <li class="tag tag--butter">Empathetic</li>
+          <li class="tag tag--tangerine">Bold</li>
+        </ul>
+
+        <div class="about__cols">
+          <div>
+            <h3>Tools</h3>
+            <ul class="plain-list">
+              <li>Figma</li>
+              <li>FigJam</li>
+              <li>[Tool]</li>
+              <li>[Tool]</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Experience</h3>
+            <ul class="plain-list timeline">
+              <li><strong>[Role]</strong>, [Company] <span>[Year]–now</span></li>
+              <li><strong>[Role]</strong>, [Company] <span>[Year]–[Year]</span></li>
+              <li><strong>[Course or degree]</strong>, [School] <span>[Year]</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact__sun" aria-hidden="true"></div>
+      <div class="contact__inner">
+        <h2 id="contact-title" class="contact__title">Say hi</h2>
+        <p class="contact__intro">Have a project, a role or just a question? I'd love to hear from you.</p>
+        <a class="btn btn--forest btn--big" href="mailto:hello@example.com">hello@example.com</a>
+        <ul class="contact__links">
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Behance</a></li>
+          <li><a href="#">Dribbble</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/img/logo-mark.svg" alt="" width="30" height="36" class="footer__mark">
+    <p>© <span data-year>2026</span> Anna Klenóczki</p>
+  </footer>
+
+  <!-- Placeholder mockup drawing, reused by every project card -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mockup" viewBox="0 0 400 260">
+      <rect width="400" height="260" fill="var(--block)"/>
+      <circle cx="380" cy="10" r="90" fill="var(--spot)"/>
+      <g transform="rotate(-4 170 140)">
+        <rect x="40" y="70" width="260" height="160" rx="10" fill="#fff"/>
+        <path d="M40 80a10 10 0 0 1 10-10h240a10 10 0 0 1 10 10v12H40z" fill="var(--ink)"/>
+        <circle cx="54" cy="81" r="3" fill="var(--butter)"/><circle cx="64" cy="81" r="3" fill="var(--butter)"/>
+        <rect x="58" y="108" width="100" height="9" rx="4.5" fill="var(--ink)"/>
+        <rect x="58" y="125" width="80" height="6" rx="3" fill="#E4DCCF"/>
+        <rect x="58" y="137" width="90" height="6" rx="3" fill="#E4DCCF"/>
+        <rect x="58" y="160" width="52" height="16" rx="8" fill="var(--tangerine)"/>
+        <rect x="178" y="110" width="74" height="84" rx="6" fill="var(--screen)"/>
+      </g>
+      <g transform="rotate(5 310 160)">
+        <rect x="250" y="50" width="120" height="200" rx="16" fill="#fff"/>
+        <rect x="262" y="64" width="96" height="72" rx="10" fill="var(--screen)"/>
+        <rect x="262" y="148" width="64" height="7" rx="3.5" fill="var(--ink)"/>
+        <rect x="262" y="161" width="80" height="5" rx="2.5" fill="#E4DCCF"/>
+        <rect x="262" y="180" width="40" height="34" rx="7" fill="var(--butter)"/>
+        <rect x="310" y="180" width="40" height="34" rx="7" fill="var(--peri)"/>
+        <rect x="262" y="224" width="96" height="14" rx="7" fill="var(--tangerine)"/>
+      </g>
+    </symbol>
+  </svg>
+</body>
+</html>
