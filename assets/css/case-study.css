@@ -98,7 +98,12 @@
   background: var(--tone);
   text-transform: uppercase;
 }
-.cs-image img { width: 100%; height: auto; }
+.cs-image img, .cs-cover img { width: 100%; height: auto; border-radius: 20px; }
+.cs-image img { border: 1px solid var(--line); background: var(--paper); }
+.cs-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: start; }
+.cs-pair .cs-image { margin-left: 0; }
+.cs-section em { font-style: italic; color: var(--ink); }
+.cs-section p strong { color: var(--ink); font-weight: 500; }
 .cs-image figcaption { margin-top: .6rem; color: var(--ink-2); }
 
 .cs-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
@@ -131,4 +136,5 @@
   .cs-section > div, .cs-section > ol { border-top: 0; }
   .cs-image { margin-left: 0; }
   .cs-stats { grid-template-columns: 1fr; }
+  .cs-pair { grid-template-columns: 1fr; gap: 0; }
 }

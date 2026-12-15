@@ -3,18 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>[Project name] · Anna Klenóczki</title>
-  <meta name="description" content="[One-sentence summary of this case study]">
+  <title>CalmFeed · Anna Klenóczki</title>
+  <meta name="description" content="CalmFeed: a UX case study for a mobile app that helps owners of dogs with food allergies feed them safely and with confidence.">
   <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..700,0..100;1,9..144,300..700,0..100&family=Geist:wght@400..600&family=Geist+Mono:wght@400;500&display=swap">
-  <link rel="stylesheet" href="../assets/css/style.css?v=13">
-  <link rel="stylesheet" href="../assets/css/case-study.css?v=13">
-  <script src="../assets/js/main.js?v=13" defer></script>
+  <link rel="stylesheet" href="../assets/css/style.css?v=14">
+  <link rel="stylesheet" href="../assets/css/case-study.css?v=14">
+  <script src="../assets/js/main.js?v=14" defer></script>
 </head>
-<!-- Copy this file for each project (e.g. work/my-app.html).
-     Set --tone below to the project's color: var(--pink), var(--tangerine), var(--lime), var(--peri) or var(--butter). -->
 <body class="cs" style="--tone: var(--pink);">
   <a class="skip-link" href="#main">Skip to content</a>
 
@@ -37,91 +35,169 @@
   <main id="main">
     <header class="cs-hero">
       <a class="btn btn--ghost btn--small cs-back" href="../index.html#work">← All work</a>
-      <p class="mono cs-hero__num">Case study 01</p>
-      <h1 class="cs-title">[Project name]</h1>
-      <p class="cs-lede">[One line: what you designed, for whom, and <mark>the result</mark>.]</p>
+      <p class="mono cs-hero__num">Case study 01 · Mobile app</p>
+      <h1 class="cs-title">CalmFeed</h1>
+      <p class="cs-lede">A feeding companion for dogs with food allergies. It helps owners choose safe food, log meals and follow a plan, so mealtime feels like <mark>care again, not worry.</mark></p>
     </header>
 
     <dl class="cs-facts mono">
-      <div><dt>Role</dt><dd>[UX/UI designer]</dd></div>
-      <div><dt>Timeline</dt><dd>[6 weeks, 2026]</dd></div>
-      <div><dt>Team</dt><dd>[Solo / PM + 2 devs]</dd></div>
-      <div><dt>Tools</dt><dd>[Figma, Maze]</dd></div>
+      <div><dt>Role</dt><dd>UX research, UX/UI design, branding</dd></div>
+      <div><dt>Context</dt><dd>DesignLab UX Academy, 2026</dd></div>
+      <div><dt>Team</dt><dd>Solo project, mentor feedback</dd></div>
+      <div><dt>Tools</dt><dd>Figma, Miro, Zoom</dd></div>
     </dl>
 
     <figure class="cs-cover">
-      <!-- Replace with your cover image:
-           <img src="../assets/img/projects/project-cover.png" alt="Describe the screens"> -->
-      <svg class="mock" viewBox="0 0 400 260" aria-hidden="true"><use href="#mockup"/></svg>
+      <img src="../assets/img/projects/calmfeed/cover.jpg" alt="Four CalmFeed screens: login with the dog-and-bone logo, home dashboard, food log and weekly meal planner" width="2400" height="1240">
     </figure>
 
     <div class="cs-body">
       <section class="cs-section">
-        <h2 class="mono">The problem</h2>
+        <h2 class="mono">The spark</h2>
         <div>
-          <p class="cs-big">[What was wrong, and for whom? Say it in one or two sentences.]</p>
-          <p>[Who are the users, and why did it matter to them and to the business?]</p>
+          <p class="cs-big">Why is caring for a pet’s diet so stressful, even when we do it out of love?</p>
+          <p>I kept coming back to this question from my own life with dogs. Food allergies in dogs are getting more common, and owners end up in a long trial-and-error loop. Advice is scattered across forums, breeders, vets and packaging, and much of it contradicts itself.</p>
+          <p>There was no simple digital tool that helps an owner track allergies, get nutrition guidance and pick suitable products in one place.</p>
         </div>
       </section>
 
       <section class="cs-section">
         <h2 class="mono">Research</h2>
         <div>
-          <p>[What you did to understand the problem: interviews, surveys, competitor review, analytics. Keep it to what changed your thinking.]</p>
-          <blockquote class="cs-quote">“[A real quote from a user that sums up the problem.]”</blockquote>
+          <p>I started with a competitive review of seven apps and sites, including Balance It, Zooplus, DuePet and MyPetCal. Each solved one piece, such as recipes, shopping or calorie logs, but none was built around allergies. Some mainly sold their own supplements.</p>
+          <p>Then I interviewed six dog owners with different levels of experience about their routines, frustrations and feelings around feeding, vets and online advice. I synthesised the interviews on an affinity map.</p>
+          <blockquote class="cs-quote">“I’m always watching her. If her stomach makes even a tiny noise, I start to worry. I just wish I could relax knowing I’m doing everything right.”</blockquote>
         </div>
       </section>
+
+      <figure class="cs-image">
+        <img src="../assets/img/projects/calmfeed/affinity-map.jpg" alt="Affinity map in Miro with sticky notes grouped into Advice, Feeding, Allergies, Health, Vet, Online tools, Daily routine and Wishes" width="1800" height="735" loading="lazy">
+        <figcaption class="mono">Affinity map: six interviews grouped into themes</figcaption>
+      </figure>
 
       <section class="cs-section">
         <h2 class="mono">Key insights</h2>
         <ol class="cs-insights">
-          <li><span class="mono">01</span><strong>[Insight one]</strong><p>[One sentence on what you learned.]</p></li>
-          <li><span class="mono">02</span><strong>[Insight two]</strong><p>[One sentence on what you learned.]</p></li>
-          <li><span class="mono">03</span><strong>[Insight three]</strong><p>[One sentence on what you learned.]</p></li>
+          <li><span class="mono">01</span><strong>Conflicting advice creates anxiety</strong><p>Vets, breeders and the internet all say different things, so owners fear one wrong bite could harm their dog, and feel guilty when it happens.</p></li>
+          <li><span class="mono">02</span><strong>Labels are the daily battle</strong><p>Hidden allergens, vague product descriptions and missing information turn every shop visit into careful label checking.</p></li>
+          <li><span class="mono">03</span><strong>One trusted place, made for my dog</strong><p>Owners want verified information personalised to breed, age and allergies, plus a record of meals and reactions they can actually look back on.</p></li>
         </ol>
       </section>
 
-      <figure class="cs-image">
-        <div class="cs-placeholder mono">[Sketches, flows or wireframes]</div>
-        <figcaption class="mono">[Caption: what this image shows]</figcaption>
-      </figure>
+      <section class="cs-section">
+        <h2 class="mono">Who it’s for</h2>
+        <ol class="cs-insights">
+          <li><span class="mono">A</span><strong>Kristina, the devoted dog mom</strong><p>Has cared for dogs with heart, neurological and allergy issues. Wants one reliable place for health, food and medical records.</p></li>
+          <li><span class="mono">B</span><strong>Lotti, the preventive groomer</strong><p>Sees allergic dogs every day at work. Believes prevention beats treatment and wants expert-verified food information.</p></li>
+          <li><span class="mono">C</span><strong>Marta, the always-alert owner</strong><p>Her small Maltese is allergic to poultry. She needs clear labels and filters so she can choose food with confidence.</p></li>
+        </ol>
+      </section>
 
       <section class="cs-section">
-        <h2 class="mono">Design</h2>
+        <h2 class="mono">Point of view</h2>
         <div>
-          <p>[How you got from insights to the solution. Mention one or two decisions you made, the options you dropped, and why.]</p>
+          <p class="cs-big">Owners of allergy-prone dogs need simple, trustworthy guidance, because conflicting advice turns feeding into fear.</p>
+          <p><strong>How might we</strong> reduce anxiety around feeding decisions with reliable, personalised guidance? <strong>How might we</strong> make tracking safe foods and symptoms effortless? <strong>How might we</strong> turn feeding an allergic dog into a bonding moment instead of a chore?</p>
         </div>
       </section>
 
       <figure class="cs-image cs-image--wide">
-        <div class="cs-placeholder mono">[Final screens]</div>
-        <figcaption class="mono">[Caption: what this image shows]</figcaption>
+        <img src="../assets/img/projects/calmfeed/storyboard.jpg" alt="Hand-drawn storyboards for two concepts, CalmFeed and Pawtterns" width="1364" height="659" loading="lazy">
+        <figcaption class="mono">Storyboards for two concepts: CalmFeed (feeding guidance) and Pawtterns (symptom tracking)</figcaption>
       </figure>
 
       <section class="cs-section">
-        <h2 class="mono">Results</h2>
+        <h2 class="mono">Defining the product</h2>
         <div>
-          <ul class="cs-stats">
-            <li><strong>[+32%]</strong><span class="mono">[task success]</span></li>
-            <li><strong>[4.6/5]</strong><span class="mono">[ease of use]</span></li>
-            <li><strong>[-40s]</strong><span class="mono">[time to sign up]</span></li>
-          </ul>
-          <p>[What happened after: test results, feedback, or what you'd measure next.]</p>
+          <p>I sketched two ideas. Pawtterns focused on tracking symptoms in depth. CalmFeed focused only on safe feeding. I chose CalmFeed because it answered the most urgent question I heard in every interview: <em>“What can I safely give my dog right now?”</em></p>
+          <p>From there I prioritised the feature set. The must-haves were a pet profile with allergies, a daily feeding dashboard, a meal log, an ingredient scanner and food search. A community, recipes and a shop went to “later”. A sitemap and two core task flows, checking a food and logging a meal, kept the scope focused.</p>
         </div>
+      </section>
+
+      <div class="cs-pair">
+        <figure class="cs-image">
+          <img src="../assets/img/projects/calmfeed/sitemap.jpg" alt="Sitemap with Home, Profile, Feeding, Progress, Community and Scan" width="1138" height="574" loading="lazy">
+          <figcaption class="mono">Sitemap</figcaption>
+        </figure>
+        <figure class="cs-image">
+          <img src="../assets/img/projects/calmfeed/task-flows.jpg" alt="Task flows for checking whether a food is safe and for logging a meal" width="964" height="643" loading="lazy">
+          <figcaption class="mono">Task flows: check a food, log a meal</figcaption>
+        </figure>
+      </div>
+
+      <section class="cs-section">
+        <h2 class="mono">Design</h2>
+        <div>
+          <p>I moved from paper sketches to grey wireframes in Figma. I tested several home screen options, for example whether the dog’s profile or today’s meals should come first. The home screen became a calm daily overview: the dog’s allergies, today’s nutrition progress, an allergy alert and safe recipes.</p>
+          <p>For the visual design I chose a warm, earthy palette of cocoa, peach and cream, with a playful rounded display font. The aim was a product that feels caring and friendly, not clinical. Safety tags like <em>grain-free</em> and <em>allergy-safe</em> sit on every food, so the answer is visible at a glance.</p>
+        </div>
+      </section>
+
+      <div class="cs-pair">
+        <figure class="cs-image">
+          <img src="../assets/img/projects/calmfeed/sketches.jpg" alt="Paper sketches of login, home screen options and the scan flow" width="1346" height="1172" loading="lazy">
+          <figcaption class="mono">Sketches: home screen options and scan flow</figcaption>
+        </figure>
+        <figure class="cs-image">
+          <img src="../assets/img/projects/calmfeed/lofi.jpg" alt="Low-fidelity wireframes of profile, log food and home screen" width="970" height="1124" loading="lazy">
+          <figcaption class="mono">Low-fidelity wireframes in Figma</figcaption>
+        </figure>
+      </div>
+
+      <figure class="cs-image cs-image--wide">
+        <img src="../assets/img/projects/calmfeed/final-screens.jpg" alt="Five high-fidelity CalmFeed screens: home, food log, add-item sheet, meal planner and dog profile" width="2400" height="1640" loading="lazy">
+        <figcaption class="mono">High-fidelity screens: home, food log, adding a meal, planner and Buddy’s profile</figcaption>
+      </figure>
+
+      <section class="cs-section">
+        <h2 class="mono">Brand</h2>
+        <div>
+          <p>The logo is a dog holding a bone. The bone points to nutrition and the dog to who it’s for, so the purpose is clear at first glance. I explored three directions: a CF monogram, the dog and a script wordmark. After feedback the illustrated dog was the strongest, because it immediately says what the platform is about.</p>
+        </div>
+      </section>
+
+      <figure class="cs-image">
+        <img src="../assets/img/projects/calmfeed/brand-logo.jpg" alt="Logo options: CF monogram, dog with bone, and script wordmark" width="1690" height="540" loading="lazy">
+        <figcaption class="mono">Logo explorations; the dog with a bone was chosen</figcaption>
+      </figure>
+
+      <section class="cs-section">
+        <h2 class="mono">Usability testing</h2>
+        <div>
+          <p>I ran moderated tests with five participants, in person and over Zoom. Their task was to log “Salmon Bites” for the dog’s lunch, and I also asked how they felt about the visual style.</p>
+          <ul class="cs-stats">
+            <li><strong>5/5</strong><span class="mono">completed the task</span></li>
+            <li><strong>&lt;1 min</strong><span class="mono">to log a meal once started</span></li>
+            <li><strong>3/5</strong><span class="mono">missed the + button at first</span></li>
+          </ul>
+          <p>The flow itself worked: once people found the entry point, everyone finished on their own in under a minute. The friction was discoverability. The unlabeled + button in the nav bar was easy to miss, especially for less tech-savvy users. All five liked the warm palette and described it as “calm”, “welcoming” and “made for dogs”.</p>
+          <blockquote class="cs-quote">“I really like that there is no more info. It’s just enough, because if it were more, I would be lost.”</blockquote>
+        </div>
+      </section>
+
+      <section class="cs-section">
+        <h2 class="mono">What I’d change next</h2>
+        <ol class="cs-insights">
+          <li><span class="mono">01</span><strong>Label the + button “Log meal”</strong><p>The single most common issue: a small change with a big impact on discoverability.</p></li>
+          <li><span class="mono">02</span><strong>Make allergen tags unambiguous</strong><p>One tester asked whether “Chicken-free” meant the dog eats chicken or is allergic to it. In a health app that’s critical, so the tags will read “Allergic to: Chicken”.</p></li>
+          <li><span class="mono">03</span><strong>Confirm every save</strong><p>Add a short success message and highlight the new item, so users know their meal was logged.</p></li>
+          <li><span class="mono">04</span><strong>Rebalance the food log</strong><p>The dark meal headers pulled the eye more than the food itself. Lighter headers and a stronger daily-goal view fix the hierarchy without a redesign.</p></li>
+        </ol>
       </section>
 
       <section class="cs-section">
         <h2 class="mono">What I learned</h2>
         <div>
-          <p>[One or two honest reflections. What would you do differently next time?]</p>
+          <p>Narrowing the scope was the hardest and most valuable decision. Owners wanted a lot of things, but focusing on safe feeding made every screen calmer and easier to test.</p>
+          <p>Testing also showed me that a solid flow isn’t enough if people can’t find where it starts, and that wording carries as much weight as layout when someone’s pet’s health is involved.</p>
         </div>
       </section>
     </div>
 
-    <nav class="cs-next" aria-label="Next project">
-      <a href="case-study.html">
-        <span class="mono">Next project ↗</span>
-        <span class="cs-next__name">[Next project name]</span>
+    <nav class="cs-next" aria-label="More work">
+      <a href="../index.html#work">
+        <span class="mono">Back to all work ↗</span>
+        <span class="cs-next__name">All projects</span>
       </a>
     </nav>
   </main>

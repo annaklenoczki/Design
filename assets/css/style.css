@@ -207,6 +207,7 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
 
 .screen-card { left: 16%; bottom: 0; width: 64%; max-width: 330px; padding: 10px 10px 12px; background: var(--paper); text-decoration: none; }
 .screen-card .mock { width: 100%; height: auto; pointer-events: none; }
+.screen-card img.mock { display: block; border-radius: 6px; }
 .screen-card__cap { display: block; padding: .7rem .15rem 0; }
 
 /* Small hint note: quietly says the desk can be rearranged */
