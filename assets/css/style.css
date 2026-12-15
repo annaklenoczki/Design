@@ -66,7 +66,7 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
 .skip-link:focus { top: 1rem; }
 
 /* Headlines: confident editorial serif */
-.display, .hero__title, .row__name, .step h3, .value h3, .footer__word, .contact__title, .ticker__line, .row__result strong {
+.display, .hero__title, .row__name, .step h3, .value h3, .contact__title, .ticker__line, .row__result strong {
   font-family: var(--display);
   font-variation-settings: "SOFT" 0;
   font-weight: 500;
@@ -384,7 +384,8 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
 
 /* ---------- Footer ---------- */
 .footer { background: var(--ink); color: var(--cream); padding: 1.5rem 0; overflow: hidden; }
-.footer__word { font-size: clamp(7rem, 34vw, 31rem); line-height: .8; letter-spacing: -0.06em; text-align: center; color: var(--pink); }
+/* The footer word is drawn with the logo's own letters: its top row (A N) beside its bottom row (N A) */
+.footer__word { display: block; width: var(--page); height: auto; margin: clamp(1.5rem, 4vw, 3rem) auto 0; color: var(--pink); }
 .footer__row { display: flex; justify-content: space-between; gap: 1rem; margin-top: 1.75rem; }
 .footer__row a { text-decoration: none; }
 .footer__row a:hover { color: var(--pink); }
