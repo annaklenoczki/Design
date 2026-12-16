@@ -471,3 +471,7 @@ mark { background: var(--pink); color: var(--ink); padding: 0 .08em; white-space
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation: none !important; }
 }
+
+/* Highlight sits behind the text, so descenders from the line above (the p in "products") stay visible */
+.hero__title, .cs-lede { isolation: isolate; }
+.hero__title mark, .cs-lede mark { position: relative; z-index: -1; }
